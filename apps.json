@@ -1,5 +1,15 @@
 [
  {
+  "name": "tankg-control-center",
+  "desc": "Descargas de Tank-G Control Center (Windows, Linux, Android): editor de presets para la M-VAVE Tank-G",
+  "page": "https://github.com/Dotngnix/tankg-control-center-releases",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/tankg-control-center-releases/HEAD/icon.png",
+  "version": "v1.15.0",
+  "date": "2026-12-20T01:48:01Z",
+  "apk": "https://github.com/Dotngnix/tankg-control-center-releases/releases/download/v1.15.0/TankG-android.apk",
+  "size": 432130
+ },
+ {
   "name": "HTB-CPTS-Study",
   "desc": "HTB CPTS Study - Signed APK/AAB releases and update.json",
   "page": "https://github.com/Dotngnix/HTB-CPTS-Study-releases",
@@ -58,15 +68,5 @@
   "date": "2026-11-17T18:13:00Z",
   "apk": "https://github.com/Dotngnix/pocketlens/releases/download/v2.2.0/PocketLens-2.2.0.apk",
   "size": 71451
- },
- {
-  "name": "tankg-control-center",
-  "desc": "Descargas de Tank-G Control Center (Windows, Linux, Android): editor de presets para la M-VAVE Tank-G",
-  "page": "https://github.com/Dotngnix/tankg-control-center-releases",
-  "icon": "https://raw.githubusercontent.com/Dotngnix/tankg-control-center-releases/HEAD/icon.png",
-  "version": "v1.12.0",
-  "date": "2026-11-16T02:10:18Z",
-  "apk": "https://github.com/Dotngnix/tankg-control-center-releases/releases/download/v1.12.0/TankG-android.apk",
-  "size": 366386
  }
 ]
