@@ -4,10 +4,10 @@
   "desc": "Descargas de Tank-G Control Center (Windows, Linux, Android): editor de presets para la M-VAVE Tank-G",
   "page": "https://github.com/Dotngnix/tankg-control-center-releases",
   "icon": "https://raw.githubusercontent.com/Dotngnix/tankg-control-center-releases/HEAD/icon.png",
-  "version": "v1.19.2",
-  "date": "2026-12-20T17:45:42Z",
-  "apk": "https://github.com/Dotngnix/tankg-control-center-releases/releases/download/v1.19.2/TankG-android.apk",
-  "size": 3418425
+  "version": "v1.21.0",
+  "date": "2026-12-20T20:55:30Z",
+  "apk": "https://github.com/Dotngnix/tankg-control-center-releases/releases/download/v1.21.0/TankG-android.apk",
+  "size": 3434954
  },
  {
   "name": "HTB-CPTS-Study",
