@@ -1,5 +1,15 @@
 [
  {
+  "name": "MapuLingua",
+  "desc": "MapuLingua: traductor español ↔ mapudungun gratis y sin conexión (Android y Linux). Versiones publicadas.",
+  "page": "https://github.com/Dotngnix/MapuLingua",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/MapuLingua/HEAD/icon.png",
+  "version": "v1.0.2",
+  "date": "2026-12-22T18:32:59Z",
+  "apk": "https://github.com/Dotngnix/MapuLingua/releases/download/v1.0.2/MapuLingua-android.apk",
+  "size": 27587243
+ },
+ {
   "name": "tankrig",
   "desc": "Editor gratis para la pedalera M-VAVE Tank-G (Windows, Linux, Android): presets, UltraRig, capturas NAM (AMP EXTRA), IA, setlists y afinador.",
   "page": "https://github.com/Dotngnix/tankrig",
@@ -8,16 +18,6 @@
   "date": "2026-12-22T17:06:42Z",
   "apk": "https://github.com/Dotngnix/tankrig/releases/download/v1.22.2/TankG-android.apk",
   "size": 3443217
- },
- {
-  "name": "MapuLingua",
-  "desc": "MapuLingua: traductor español ↔ mapudungun gratis y sin conexión (Android y Linux). Versiones publicadas.",
-  "page": "https://github.com/Dotngnix/MapuLingua",
-  "icon": "https://raw.githubusercontent.com/Dotngnix/MapuLingua/HEAD/icon.png",
-  "version": "v1.0.1",
-  "date": "2026-12-22T17:01:47Z",
-  "apk": "https://github.com/Dotngnix/MapuLingua/releases/download/v1.0.1/MapuLingua-android.apk",
-  "size": 27586051
  },
  {
   "name": "HTB-CPTS-Study",
