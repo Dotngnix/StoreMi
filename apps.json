@@ -4,10 +4,10 @@
   "desc": "Editor gratis para la pedalera M-VAVE Tank-G (Windows, Linux, Android): presets, UltraRig, capturas NAM (AMP EXTRA), IA, setlists y afinador.",
   "page": "https://github.com/Dotngnix/tankrig",
   "icon": "https://raw.githubusercontent.com/Dotngnix/tankrig/HEAD/icon.png",
-  "version": "v1.27.0",
-  "date": "2026-12-26T04:42:28Z",
-  "apk": "https://github.com/Dotngnix/tankrig/releases/download/v1.27.0/TankG-android.apk",
-  "size": 3570466
+  "version": "v1.28.1",
+  "date": "2026-12-26T17:34:29Z",
+  "apk": "https://github.com/Dotngnix/tankrig/releases/download/v1.28.1/TankG-android.apk",
+  "size": 3586918
  },
  {
   "name": "MapuLingua",
